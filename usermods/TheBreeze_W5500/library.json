@@ -1,0 +1,5 @@
+{
+  "name": "TheBreeze_W5500",
+  "build": { "libArchive": false },
+  "dependencies": {}
+}
